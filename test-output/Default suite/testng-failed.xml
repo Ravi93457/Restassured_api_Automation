@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="api.testCart.Cart_Test">
+        <methods>
+          <include name="setup"/>
+          <include name="test_getCart"/>
+          <include name="test_getAuthToken"/>
+          <include name="tearDown"/>
+          <include name="deleteCart"/>
+          <include name="test_getUpdatedCart"/>
+          <include name="test_updateCart"/>
+          <include name="test_addToCart"/>
+        </methods>
+      </class> <!-- api.testCart.Cart_Test -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

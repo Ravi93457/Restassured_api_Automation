@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T13:55:56 IST" name="CartTest" finished-at="2026-03-09T13:55:59 IST" duration-ms="3193">
+    <groups>
+    </groups>
+    <test started-at="2026-03-09T13:55:56 IST" name="Test" finished-at="2026-03-09T13:55:59 IST" duration-ms="3193">
+      <class name="api.testCart.Cart_Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:56 IST" name="setup" finished-at="2026-03-09T13:55:56 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_getAuthToken()[pri:1, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:56 IST" name="test_getAuthToken" finished-at="2026-03-09T13:55:58 IST" duration-ms="1794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_getAuthToken -->
+        <test-method signature="test_addToCart()[pri:2, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:58 IST" name="test_addToCart" finished-at="2026-03-09T13:55:58 IST" depends-on-methods="api.testCart.Cart_Test.test_getAuthToken" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_addToCart -->
+        <test-method signature="test_getCart()[pri:3, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:58 IST" name="test_getCart" finished-at="2026-03-09T13:55:59 IST" depends-on-methods="api.testCart.Cart_Test.test_addToCart" duration-ms="346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_getCart -->
+        <test-method signature="test_updateCart()[pri:4, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:59 IST" name="test_updateCart" finished-at="2026-03-09T13:55:59 IST" depends-on-methods="api.testCart.Cart_Test.test_getCart" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_updateCart -->
+        <test-method signature="test_getUpdatedCart()[pri:5, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:59 IST" name="test_getUpdatedCart" finished-at="2026-03-09T13:55:59 IST" depends-on-methods="api.testCart.Cart_Test.test_updateCart" duration-ms="197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_getUpdatedCart -->
+        <test-method signature="deleteCart()[pri:6, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:59 IST" name="deleteCart" finished-at="2026-03-09T13:55:59 IST" depends-on-methods="api.testCart.Cart_Test.test_getUpdatedCart" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:api.testCart.Cart_Test@6a6cb05c]" started-at="2026-03-09T13:55:59 IST" name="tearDown" finished-at="2026-03-09T13:55:59 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- api.testCart.Cart_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- CartTest -->
+</testng-results>
